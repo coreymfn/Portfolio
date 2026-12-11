@@ -182,6 +182,9 @@ h2 {
   display: flex;
   flex-direction: column;
 }
+#projects .card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+}
 .project-link {
   margin-top: auto;
   color: #d4af37;
