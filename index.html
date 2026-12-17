@@ -3,323 +3,506 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#160e0f" />
+    <meta name="color-scheme" content="dark" />
     <title>Corey Nixon | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Corey Nixon, an aspiring software developer at Base Camp building web apps and games with Python, Django, and React."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <nav>
-      <a href="#" class="logo">Corey Nixon</a>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Education</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+    <!-- Floating navigation pill -->
+    <header class="topbar">
+      <a href="#top" class="logo">Corey Nixon</a>
 
-    <header class="hero">
-      <h1>Corey Nixon</h1>
-      <p>Aspiring Software Developer</p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn">View My Projects</a>
-        <a href="Corey Nixon Resume.pdf" class="btn resume-btn" target="_blank">
-          Download Resume
-        </a>
-      </div>
+      <button
+        class="nav-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="nav-wrap"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-wrap" id="nav-wrap" aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <span class="nav-indicator" aria-hidden="true"></span>
+      </nav>
     </header>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <div class="card">
-        <p>
-          Hello! My name is Corey Nixon and I am from North Mississippi. I am
-          currently a software development student at Base Camp Coding Academy
-          where I am building skills in Python, HTML, CSS, SQL, Git, JavaScript,
-          React, Django, Java, Spring and software development best practices.
-        </p>
-        <br />
-        <p>
-          During my time at Base Camp, I have developed projects ranging from
-          text-based games to business management applications and responsive
-          websites.
-        </p>
-        <br />
-        <p>
-          After graduation, I hope to begin my career as a software developer
-          where I can continue learning, solving problems, and building software
-          that makes a positive impact.
-        </p>
-      </div>
-    </section>
-    <section id="skills">
-      <h2>Technologies</h2>
-      <div class="grid">
-        <div class="card tech-card">
-          <img src="Images/Python.png" alt="Python Logo" class="tech-image" />
-          <div class="tech-description">
-            Python is used for software development, automation, data analysis,
-            and web applications.
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h1>
+              <span class="line"><span style="--d: 0.1s">Corey</span></span>
+              <span class="line"
+                ><span class="gold" style="--d: 0.25s">Nixon</span></span
+              >
+            </h1>
+            <p class="role hero-fade" style="--d: 0.7s">
+              Aspiring Software Developer
+            </p>
+            <div class="hero-buttons hero-fade" style="--d: 0.9s">
+              <a href="#projects" class="btn btn-primary">View My Projects</a>
+              <a
+                href="https://docs.google.com/document/d/116DAOBjdlafMlzK0ktQpOGqmhyv2wiTl2W3xiN_3Jq8/edit?pli=1&tab=t.0"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener"
+              >
+                View Resume
+              </a>
+            </div>
           </div>
-          <h3>Python</h3>
-        </div>
 
-        <div class="card tech-card">
-          <img src="Images/HTML.png" alt="HTML Logo" class="tech-image" />
-          <div class="tech-description">
-            HTML provides the structure and content of web pages.
+          <!-- Project previews: drift with the cursor, click to jump to the project -->
+          <div class="stack" aria-label="Preview of my projects">
+            <a
+              class="stack-card"
+              href="#my-fitty"
+              style="--r: -6deg; --depth: 10; --d: 0.5s; left: 0; top: 0"
+            >
+              <img src="Images/MyFitty.png" alt="" />
+              <span>My Fitty</span>
+            </a>
+            <a
+              class="stack-card"
+              href="#delvin"
+              style="--r: 2deg; --depth: 18; --d: 0.65s; left: 13%; top: 17%"
+            >
+              <img src="Images/Delvin.png" alt="" />
+              <span>Delvin in the Dungeon</span>
+            </a>
+            <a
+              class="stack-card"
+              href="#m-tracker"
+              style="--r: 6deg; --depth: 26; --d: 0.8s; left: 26%; top: 35%"
+            >
+              <img src="Images/M-Tracker.png" alt="" />
+              <span>M Tracker</span>
+            </a>
           </div>
-          <h3>HTML</h3>
         </div>
+      </section>
 
-        <div class="card tech-card">
-          <img src="Images/CSS.png" alt="CSS Logo" class="tech-image" />
-          <div class="tech-description">
-            CSS controls the appearance, layout, and responsiveness of websites.
+      <section id="about" class="section split">
+        <div class="split-head">
+          <h2>About Me</h2>
+        </div>
+        <div class="split-body">
+          <div class="prose">
+            <p>
+              Hello! My name is Corey Nixon and I am from North Mississippi. I
+              am currently a software development student at Base Camp where I
+              am building skills in Python, HTML, CSS, SQL, Git, JavaScript,
+              React, Django, Java, Spring and software development best
+              practices.
+            </p>
+            <p>
+              My path into coding started with video games. I was downloading
+              mods for Fallout: New Vegas, and that is what pulled me in.
+              Outside of coding I'm usually playing games or reading manga and
+              manhwa.
+            </p>
+            <p>
+              During my time at Base Camp, I have developed projects ranging
+              from text-based games to business management applications and
+              responsive websites. After graduation, I hope to begin my career
+              as a software developer where I can continue learning, solving
+              problems, and building software that makes a positive impact.
+            </p>
           </div>
-          <h3>CSS</h3>
-        </div>
 
-        <div class="card tech-card">
-          <img src="Images/SQL.png" alt="SQL Logo" class="tech-image" />
-          <div class="tech-description">
-            SQL is used to store, retrieve, and manage database information.
-          </div>
-          <h3>SQL</h3>
-        </div>
-
-        <div class="card tech-card">
-          <img src="Images/Git.png" alt="Git Logo" class="tech-image" />
-          <div class="tech-description">
-            Git tracks code changes and supports team collaboration.
-          </div>
-          <h3>Git</h3>
-        </div>
-
-        <div class="card tech-card">
-          <img
-            src="Images/JavaScript.png"
-            alt="JavaScript Logo"
-            class="tech-image"
-          />
-          <div class="tech-description">
-            JavaScript adds interactivity and dynamic behavior to websites.
-          </div>
-          <h3>JavaScript</h3>
-        </div>
-
-        <div class="card tech-card">
-          <img src="Images/Java.png" alt="Java Logo" class="tech-image" />
-          <div class="tech-description">
-            Java is a programming language used for desktop, web, and enterprise
-            software.
-          </div>
-          <h3>Java</h3>
-        </div>
-
-        <div class="card tech-card">
-          <img src="Images/React.png" alt="React Logo" class="tech-image" />
-          <div class="tech-description">
-            React is used to build modern interactive user interfaces.
-          </div>
-          <h3>React</h3>
-        </div>
-
-        <div class="card tech-card">
-          <img src="Images/Django.png" alt="Django Logo" class="tech-image" />
-          <div class="tech-description">
-            Django is a Python framework used for web application development.
-          </div>
-          <h3>Django</h3>
-        </div>
-        <div class="card tech-card">
-          <img src="Images/Spring.png" alt="Spring Logo" class="tech-image" />
-          <div class="tech-description">
-            Spring is a Java framework commonly used for enterprise web
-            applications.
-          </div>
-          <h3>Spring</h3>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2>Education & Experience</h2>
-
-      <div class="grid">
-        <div class="card">
-          <h3>Base Camp Coding Academy</h3>
-
-          <p><strong>Software Development Student</strong></p>
-
-          <p>2026 - Present</p>
-
-          <br />
-
-          <p>
-            Currently enrolled in an intensive software development program
-            focused on preparing students for careers in the technology industry
-            through project-based learning and professional development.
-          </p>
-          <br />
-          <p>
-            Studying Python, HTML, CSS, JavaScript, SQL, Git, React, Django,
-            Java, and Spring while building practical applications, responsive
-            websites, and software projects.
-          </p>
-          <br />
-        </div>
-
-        <div class="card">
-          <h3>Project Experience</h3>
-
-          <p><strong>Personal & Academic Projects</strong></p>
-
-          <p>2026 - Present</p>
-
-          <br />
-
-          <p>
-            Designed and developed multiple software projects, including
-            text-based role-playing games, business management applications, and
-            responsive websites.
-          </p>
-
-          <br />
-
-          <p>
-            Applied programming concepts such as object-oriented design, file
-            handling, testing, debugging, and user interface development while
-            working through real-world software challenges.
-          </p>
-        </div>
-      </div>
-    </section>
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <div class="card">
-          <img
-            src="Images/Delvin.png"
-            alt="Dungeon Crawler Screenshot"
-            class="project-image"
-          />
-
-          <h3>Delvin in the Dungeon</h3>
-          <p>
-            A text-based role-playing game featuring combat, inventory systems,
-            spells, character classes, and exploration.
-          </p>
-          <h4>Technologies Used</h4>
-          <ul class="tech-list">
-            <li>Python</li>
-            <li>Object-Oriented Programming</li>
-            <li>Classes & Inheritance</li>
-            <li>Game Logic</li>
+          <ul class="glance" aria-label="A few things about me">
+            <li class="reveal" style="--i: 0">
+              <h3>How it started</h3>
+              <p>Downloading mods for Fallout: New Vegas.</p>
+            </li>
+            <li class="reveal" style="--i: 1">
+              <h3>Off the clock</h3>
+              <p>Playing games and reading manga and manhwa.</p>
+            </li>
           </ul>
-          <a
-            href="https://github.com/coreymfn/Delvin"
-            class="project-link"
-            target="_blank"
-          >
-            View Source Code
-          </a>
         </div>
-        <div class="card">
-          <img
-            src="Images/M-Tracker.png"
-            alt="Hope Beyond Crohn's Website Screenshot"
-            class="project-image"
-          />
+      </section>
 
-          <h3>M Tracker</h3>
-
-          <p>
-            A full-stack book tracker for manga, manhwa, and manhua readers, built solo in one week with Django. Users keep a personal library with custom covers and chapter progress, and share ratings, reviews, and discussions with a community.
+      <section id="skills" class="section split">
+        <div class="split-head">
+          <h2>Technologies</h2>
+          <p class="section-note">
+            Pick a technology to see which projects use it.
           </p>
-
-          <h4>Technologies Used</h4>
-
-          <ul class="tech-list">
-            <li>Python</li>
-            <li>Django</li>
-            <li>SQLite</li>
-            <li>JavaScript (Fetch/AJAX)</li>
-            <li>Pillow</li>
-          </ul>
-                    <a
-            href="https://book-tracker-ejvo.onrender.com/community/"
-            class="project-link"
-            target="_blank"
-          >
-            View Site
-          </a>
-          <a
-            href="https://github.com/coreymfn/Book-Tracker"
-            class="project-link"
-            target="_blank"
-          >
-            View Source Code
-          </a>
         </div>
-        <div class="card">
-          <img
-            src="Images/MyFitty.png"
-            alt="My Fitty nutrition tracking application screenshot"
-            class="project-image"
-          />
-          <h3>My Fitty</h3>
-          <p>
-            A nutrition tracking application built with React
-            that allows users to log food, monitor nutritional
-            information, track protein intake, and manage
-            personalized nutrition goals.
+        <div class="split-body">
+          <div
+            class="tech-grid"
+            role="group"
+            aria-label="Filter projects by technology"
+          >
+            <button
+              type="button"
+              class="tech"
+              data-tech="python"
+              data-desc="Python is used for software development, automation, data analysis, and web applications."
+              aria-pressed="false"
+            >
+              <img src="Images/Python.png" alt="" /><span>Python</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="javascript"
+              data-desc="JavaScript adds interactivity and dynamic behavior to websites."
+              aria-pressed="false"
+            >
+              <img src="Images/JavaScript.png" alt="" /><span>JavaScript</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="django"
+              data-desc="Django is a Python framework used for web application development."
+              aria-pressed="false"
+            >
+              <img src="Images/Django.png" alt="" /><span>Django</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="react"
+              data-desc="React is used to build modern interactive user interfaces."
+              aria-pressed="false"
+            >
+              <img src="Images/React.png" alt="" /><span>React</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="html"
+              data-desc="HTML provides the structure and content of web pages."
+              aria-pressed="false"
+            >
+              <img src="Images/HTML.png" alt="" /><span>HTML</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="css"
+              data-desc="CSS controls the appearance, layout, and responsiveness of websites."
+              aria-pressed="false"
+            >
+              <img src="Images/CSS.png" alt="" /><span>CSS</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="sql"
+              data-desc="SQL is used to store, retrieve, and manage database information."
+              aria-pressed="false"
+            >
+              <img src="Images/SQL.png" alt="" /><span>SQL</span>
+            </button>
+            <button
+              type="button"
+              class="tech"
+              data-tech="git"
+              data-desc="Git tracks code changes and supports team collaboration."
+              aria-pressed="false"
+            >
+              <img src="Images/Git.png" alt="" /><span>Git</span>
+            </button>
+          </div>
+          <p class="tech-caption" id="tech-caption" aria-live="polite">
+            Pick a technology to see what it does.
           </p>
-          <h4>Technologies Used</h4>
-          <ul class="tech-list">
-            <li>React</li>
-            <li>JavaScript</li>
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>Local Storage</li>
-          </ul>
-          <a
-            href="https://github.com/coreymfn/food_calorie_project"
-            class="project-link"
-            target="_blank"
-          >
-            View Source Code
-          </a>
+          <p class="tech-link-row" id="tech-link-row" hidden>
+            <a href="#projects" class="text-link" id="tech-link"></a>
+          </p>
         </div>
-      </div>
-    </section>
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="card contact-card">
-        <p>Email: corey.nixon67@gmail.com</p>
-        <p>
-          <a
-            href="https://github.com/coreymfn"
-            class="project-link"
-            target="_blank"
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="filter-status" aria-live="polite">
+          <p id="filter-text">Showing all projects.</p>
+          <button type="button" id="filter-clear" class="text-link" hidden>
+            Show all
+          </button>
+        </div>
+
+        <div class="project-list" id="project-grid">
+          <!-- data-tech lists the technologies each project uses (used by the filter) -->
+          <article
+            class="project reveal"
+            id="m-tracker"
+            data-tech="python django javascript sql html css git"
           >
-            GitHub
-          </a>
-        </p>
-        <p>
-          <a
-            href="https://www.linkedin.com/in/corey-nixon-dev/"
-            class="project-link"
-            target="_blank"
+            <div class="project-media">
+              <img
+                src="Images/M-Tracker.png"
+                alt="Screenshot of the M Tracker book tracker"
+                loading="lazy" decoding="async"
+              />
+            </div>
+            <div class="project-body">
+              <h3>M Tracker</h3>
+              <p>
+                A full-stack book tracker for manga, manhwa, and manhua
+                readers, built solo in one week with Django. Users keep a
+                personal library with custom covers and chapter progress, and
+                share ratings, reviews, and discussions with a community.
+              </p>
+              <p class="origin">
+                <strong>Why I built it:</strong> I was tired of keeping track
+                of everything in my notes app, and having a link to where I
+                read each manhwa made it easier.
+              </p>
+              <p class="hardest">
+                <strong>The hardest part:</strong> Making sure a book wasn't added to a user's personal library just because they rated it. Ratings and library entries had to stay separate.
+              </p>
+              <ul class="chips">
+                <li>Python</li>
+                <li>Django</li>
+                <li>SQLite</li>
+                <li>JavaScript (Fetch/AJAX)</li>
+                <li>Pillow</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://book-tracker-ejvo.onrender.com/community/"
+                  class="btn btn-primary btn-small"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View site
+                </a>
+                <a
+                  href="https://github.com/coreymfn/Book-Tracker/"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project reveal"
+            id="delvin"
+            data-tech="python git"
           >
-            LinkedIn
-          </a>
-        </p>
-      </div>
-    </section>
+            <div class="project-media">
+              <img
+                src="Images/Delvin.png"
+                alt="Screenshot of Delvin in the Dungeon"
+                loading="lazy" decoding="async"
+              />
+            </div>
+            <div class="project-body">
+              <h3>Delvin in the Dungeon</h3>
+              <p>
+                A text-based role-playing game featuring combat, inventory
+                systems, spells, character classes, and exploration.
+              </p>
+              <p class="hardest">
+                <strong>The hardest part:</strong> Writing the character classes and organizing how they fit together, along with the combat logic.
+              </p>
+              <ul class="chips">
+                <li>Python</li>
+                <li>Object-Oriented Programming</li>
+                <li>Classes &amp; Inheritance</li>
+                <li>Game Logic</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/coreymfn/Delvin"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="project reveal"
+            id="my-fitty"
+            data-tech="react javascript html css git"
+          >
+            <div class="project-media">
+              <img
+                src="Images/MyFitty.png"
+                alt="Screenshot of the My Fitty nutrition tracker"
+                loading="lazy" decoding="async"
+              />
+            </div>
+            <div class="project-body">
+              <h3>My Fitty</h3>
+              <p>
+                A nutrition tracking application built with React that allows
+                users to log food, monitor nutritional information, track
+                protein intake, and manage personalized nutrition goals.
+              </p>
+              <p class="hardest">
+                <strong>The hardest part:</strong> Letting users save their own personal foods, so their data was still there when they came back.
+              </p>
+              <ul class="chips">
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Local Storage</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/coreymfn/food_calorie_project"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section split">
+        <div class="split-head">
+          <h2>Education &amp; Experience</h2>
+        </div>
+        <ol class="ledger split-body">
+          <li>
+            <p class="when">2026 - Present</p>
+            <div>
+              <h3>Base Camp</h3>
+              <p class="what">Software Development Student</p>
+              <p>
+                Currently enrolled in an intensive software development program
+                focused on preparing students for careers in the technology
+                industry through project-based learning and professional
+                development.
+              </p>
+              <p>
+                Studying Python, HTML, CSS, JavaScript, SQL, Git, React,
+                Django, Java, and Spring while building practical applications,
+                responsive websites, and software projects.
+              </p>
+            </div>
+          </li>
+          <li>
+            <p class="when">2026 - Present</p>
+            <div>
+              <h3>Project Experience</h3>
+              <p class="what">Personal &amp; Academic Projects</p>
+              <p>
+                Designed and developed multiple software projects, including
+                text-based role-playing games, business management
+                applications, and responsive websites.
+              </p>
+              <p>
+                Applied programming concepts such as object-oriented design,
+                file handling, testing, debugging, and user interface
+                development while working through real-world software
+                challenges.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="contact-panel">
+          <h2>Contact</h2>
+          <ul class="contact-list">
+            <li class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" />
+                </svg>
+              </span>
+              <div class="contact-info">
+                <span class="contact-label">Email</span>
+                <a href="mailto:corey.nixon67@gmail.com" class="contact-link">corey.nixon67@<wbr />gmail.com</a>
+              </div>
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="copy-email"
+                data-email="corey.nixon67@gmail.com"
+                aria-live="polite"
+              >
+                Copy email
+              </button>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+              </span>
+              <div class="contact-info">
+                <span class="contact-label">GitHub</span>
+                <a
+                  href="https://github.com/coreymfn"
+                  class="contact-link"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/<wbr />coreymfn</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z" />
+                </svg>
+              </span>
+              <div class="contact-info">
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/corey-nixon-dev/"
+                  class="contact-link"
+                  target="_blank"
+                  rel="noopener"
+                  >linkedin.com/in/<wbr />corey-nixon-dev</a
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
     <footer>
-      <p>© 2026 Corey Nixon</p>
+      <p>&copy; 2026 Corey Nixon</p>
     </footer>
   </body>
 </html>
